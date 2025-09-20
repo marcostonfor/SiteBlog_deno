@@ -1,0 +1,36 @@
+header {
+    width: 100%;
+    height: auto;
+    margin: 5rem auto;
+}
+
+h1 {
+    height: 20rem;
+    text-align: center;
+    font-size: 410%;
+    margin-bottom: 2rem;
+    font-family: 'Frijole', sans-serif;
+}
+
+h1 img {
+    width: 10%;
+    margin: auto 2rem;
+    padding: 2rem auto;
+    border-radius: 21%;
+    border: 0.2vw ridge violet;
+    outline: 0.3vw ridge lightpink;
+}
+
+#headerContent {
+    margin: 3rem auto;
+}
+
+#headerContent h2 {
+    text-align: center;
+}
+
+#headerContent h2 sup {
+    display: block;
+    width: fit-content;
+    font-family: 'Shantell Sans', sans-serif;
+}
